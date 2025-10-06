@@ -1,0 +1,10 @@
+export { default as DocumentIcon } from './Document';
+export { default as ExcelSpreadsheetIcon } from './ExcelSpreadsheet';
+export { default as FolderTypeIcon } from './FolderType';
+export { default as GenericIcon } from './Generic';
+export { default as ImageTypeIcon } from './ImageType';
+export { default as PdfDocumentIcon } from './PdfDocument';
+export { default as PowerpointPresentationIcon } from './PowerpointPresentation';
+export { default as PresentationIcon } from './Presentation';
+export { default as SpreadsheetIcon } from './Spreadsheet';
+export { default as WordDocumentIcon } from './WordDocument';
