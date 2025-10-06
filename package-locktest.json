@@ -3809,8 +3809,8 @@
       }
     },
     "node_modules/@in-watts-ke/idsk-core": {
-      "version": "3.1.12",
-      "resolved": "https://npm.pkg.github.com/download/@in-watts-ke/idsk-core/3.1.12/a735841659bc4e3bd3801802fcc7837202e927fc",
+      "version": "3.1.9",
+      "resolved": "https://npm.pkg.github.com/download/@in-watts-ke/idsk-core/3.1.9/a735841659bc4e3bd3801802fcc7837202e927fc",
       "integrity": "sha512-sbPdyKfFsutfBJn0v0OE1XBiRbremoan2HiHJDT8w8Hyv2WShhHIOVwusVInpI3vJFL8umJYb0qCv/5PgT/T6A==",
       "dev": true,
       "license": "GPL-3.0-or-later"
